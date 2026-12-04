@@ -71,6 +71,15 @@ const PROJECTS = [
     sub: 'AI-Powered Factory Monitoring System',
     tech: 'Python · Streamlit · AI',
   },
+  {
+    key: 'studysphere',
+    href: 'https://studysphere-ai-1-kmq0.onrender.com/',
+    gradient: 'linear-gradient(135deg,#2a1500,#7a3d00)',
+    icon: 'fa fa-graduation-cap',
+    title: 'AI StudySphere',
+    sub: 'AI-Powered Study Assistant',
+    tech: 'AI Integration · Education',
+  },
 ]
 
 export default function Portfolio() {
